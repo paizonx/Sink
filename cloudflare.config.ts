@@ -4,8 +4,8 @@ import { parseEnv } from 'node:util'
 
 import { bindings, defineConfig, triggers } from 'cf/config'
 
-const LOCAL_DEFAULT_D1_ID = 'ef964055-65bf-4b78-b109-ac9c9290ae62'
-const LOCAL_DEFAULT_KV_ID = 'ef93d42dc4b34969bab404d2e80f8dd3'
+const LOCAL_DEFAULT_D1_ID = '90f9b2ac-0e64-47a4-bd2d-f35f9279154c'
+const LOCAL_DEFAULT_KV_ID = 'bb90f0f2c390409888a2c4105dc97b42'
 
 // Explicit allowlist of non-secret runtime variables forwarded from build/deploy
 // env into Worker plain-text `vars` (so `cf deploy` preserves them across deploys).
