@@ -4,7 +4,7 @@ import { parseEnv } from 'node:util'
 
 import { bindings, defineConfig, triggers } from 'cf/config'
 
-const LOCAL_DEFAULT_D1_ID = '90f9b2ac-0e64-47a4-bd2d-f35f9279154c'
+const LOCAL_DEFAULT_D1_ID = '449b1d27-1dda-4fce-96f1-9514184b7cf5'
 const LOCAL_DEFAULT_KV_ID = 'bb90f0f2c390409888a2c4105dc97b42'
 
 // Explicit allowlist of non-secret runtime variables forwarded from build/deploy
