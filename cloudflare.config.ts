@@ -8,9 +8,8 @@ const LOCAL_DEFAULT_D1_ID = '449b1d27-1dda-4fce-96f1-9514184b7cf5'
 const LOCAL_DEFAULT_KV_ID = 'bb90f0f2c390409888a2c4105dc97b42'
 
 // Explicit allowlist of non-secret runtime variables forwarded from build/deploy
-// env into Worker plain-text `vars` (so `cf deploy` preserves them across deploys).
-// Secrets (`SINK_SITE_TOKEN`, `SINK_WEBHOOK_SECRET`) are
-// intentionally excluded and must stay as Worker encrypted Secrets.
+// ... existing code ...
+
 const PUBLIC_RUNTIME_VAR_NAMES = [
   'PREVIEW_MODE',
   'SLUG_DEFAULT_LENGTH',
